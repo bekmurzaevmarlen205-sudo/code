@@ -2352,14 +2352,14 @@
 
 
 
-class Student:
-    def __init__(self, name, age, course):
-        self.name = name
-        self.age = age
-        self.course = course
-    def __str__(self):
-        print(f"аты: {self.name}, жашы: {self.age}, канчанчы курс: {self.course}")
+# class Student:
+#     def __init__(self, name, age, course):
+#         self.name = name
+#         self.age = age
+#         self.course = course
+#     def __str__(self):
+#         print(f"аты: {self.name}, жашы: {self.age}, канчанчы курс: {self.course}")
         
-student = Student("Марлен", 16, 2)
+# student = Student("Марлен", 16, 2)
 
-print(Student)
+# print(Student)
